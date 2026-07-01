@@ -1,0 +1,3 @@
+[submodule "artifacts/inputs/source-code/spring-boot-realworld-example-app"]
+	path = artifacts/inputs/source-code/spring-boot-realworld-example-app
+	url = git@github.com:celimar-oliveira-globant/spring-boot-realworld-example-app-stepwise-submodule.git
